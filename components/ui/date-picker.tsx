@@ -15,6 +15,13 @@ type DatePickerProps = {
   className?: string
 }
 
+function formatDate(value: Date) {
+  const year = value.getFullYear()
+  const month = String(value.getMonth() + 1).padStart(2, "0")
+  const day = String(value.getDate()).padStart(2, "0")
+  return `${year}-${month}-${day}`
+}
+
 function DatePicker({
   value,
   onChange,
@@ -29,7 +36,7 @@ function DatePicker({
           className={cn("w-full justify-start text-left font-normal", !value && "text-muted-foreground", className)}
         >
           <CalendarIcon className="mr-2 size-4" />
-          {value ? value.toLocaleDateString() : placeholder}
+          {value ? formatDate(value) : placeholder}
         </Button>
       </PopoverTrigger>
       <PopoverContent className="w-auto p-0" align="start">

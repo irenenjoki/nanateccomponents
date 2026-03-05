@@ -326,7 +326,7 @@ const allComponents = [
 
 export default function ComponentsPage() {
   const [framework, setFramework] = useState("")
-  const [pickedDate, setPickedDate] = useState<Date | undefined>(new Date())
+  const [pickedDate, setPickedDate] = useState<Date | undefined>(undefined)
   const [otp, setOtp] = useState("")
   const [sliderValue, setSliderValue] = useState([40])
 
@@ -1044,7 +1044,7 @@ export function Example() {
 import { DatePicker } from "@/components/ui/date-picker"
 
 export function Example() {
-  const [pickedDate, setPickedDate] = useState<Date | undefined>(new Date())
+  const [pickedDate, setPickedDate] = useState<Date | undefined>(undefined)
   return <DatePicker value={pickedDate} onChange={setPickedDate} className="max-w-xs" />
 }`}>
           <DatePicker value={pickedDate} onChange={setPickedDate} className="max-w-xs" />
@@ -1056,7 +1056,7 @@ export function Example() {
 import { Calendar } from "@/components/ui/calendar"
 
 export function Example() {
-  const [pickedDate, setPickedDate] = useState<Date | undefined>(new Date())
+  const [pickedDate, setPickedDate] = useState<Date | undefined>(undefined)
   return <div className="max-w-xs rounded-md border"><Calendar mode="single" selected={pickedDate} onSelect={setPickedDate} /></div>
 }`}>
           <div className="max-w-xs rounded-md border">

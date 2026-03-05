@@ -15,20 +15,20 @@ export default function IntroductionPage() {
       <header className="space-y-2">
         <h1 className="text-4xl font-bold tracking-tight">Introduction</h1>
         <p className="max-w-2xl text-muted-foreground">
-          This project is a local shadcn-style UI documentation site. Components live in your codebase and are fully editable.
+          This project is the documentation site for <strong>nanatec/ui</strong>. Components are local, editable, and fully owned by Nanatec team.
         </p>
       </header>
 
       <ComponentDoc
         title="What This Tool Does"
-        description="A local component workbench to preview, copy, and customize UI primitives."
+        description="A local component workbench to preview, copy, and customize nanatec/ui primitives."
       >
         <div className="space-y-3 text-sm text-muted-foreground">
-          <p>Use this docs site to quickly test components before using them in real pages.</p>
+          <p>Use this docs site to test components before using them in production pages.</p>
           <ul className="list-disc space-y-1 pl-5">
             <li>See live previews for each component variant.</li>
-            <li>Open the <strong>Code</strong> tab to copy example usage.</li>
-            <li>Edit components in <code>components/ui</code> and refresh to see changes instantly.</li>
+            <li>Open the <strong>Code</strong> tab to copy usage examples.</li>
+            <li>Edit source in <code>components/ui</code> and refresh to see changes instantly.</li>
           </ul>
         </div>
       </ComponentDoc>
@@ -47,7 +47,7 @@ export default function IntroductionPage() {
           </ol>
           <CodeBlock
             language="bash"
-            code={`# Start the docs locally
+            code={`# Start nanatec/ui docs locally
 npm run dev
 
 # Open:
@@ -56,7 +56,7 @@ npm run dev
           />
         </div>
       </ComponentDoc>
-
+<h1 className="text-[24px] font-bold underline">Component Example</h1>
       <ComponentDoc
         title="Button"
         description="Buttons trigger actions and communicate hierarchy using variants."
